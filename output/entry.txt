@@ -1,0 +1,1 @@
+JavaScript says [] + [] is an empty string, [] + {} is '[object Object]', and somehow I'm the one who needs therapy.
